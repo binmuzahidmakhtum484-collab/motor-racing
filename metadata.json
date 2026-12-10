@@ -1,0 +1,6 @@
+{
+  "name": "Pixelite Motors Racing",
+  "description": "Retro pixel-art arcade highway racer featuring drift-nitro boost, tire strategy, and an airborne attack helicopter dropping bombs on the track.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

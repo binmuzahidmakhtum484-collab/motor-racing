@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0d14;
+  --fg: #f2f4f8;
+  --ac: #ff9a1f;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+
+@layer components {
+  .menu-backdrop {
+    background: radial-gradient(
+      ellipse at 50% 40%,
+      rgba(10, 14, 44, 0.45),
+      rgba(2, 3, 14, 0.82)
+    );
+  }
+
+  .pixel-font {
+    font-family: 'Press Start 2P', ui-monospace, monospace;
+  }
+
+  .arcade-btn {
+    font-family: 'Press Start 2P', ui-monospace, monospace;
+    font-size: 16px;
+    color: #ffffff;
+    background: linear-gradient(#ff8a1f, #e5481a);
+    border: 4px solid #1a1030;
+    border-radius: 0;
+    box-shadow: 0 5px 0 #6b1d0c, inset 0 3px 0 rgba(255, 255, 255, 0.35);
+    padding: 16px 0;
+    width: min(78vw, 300px);
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: filter 120ms ease, transform 80ms ease;
+  }
+
+  .arcade-btn:hover {
+    filter: brightness(1.12);
+  }
+
+  .arcade-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #6b1d0c;
+  }
+
+  .arcade-btn-sm {
+    font-family: 'Press Start 2P', ui-monospace, monospace;
+    width: min(60vw, 200px);
+    font-size: 12px;
+    padding: 12px 0;
+    color: #ffffff;
+    background: linear-gradient(#4a5a9a, #2b3566);
+    border: 4px solid #1a1030;
+    border-radius: 0;
+    box-shadow: 0 5px 0 #121a3a, inset 0 3px 0 rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: filter 120ms ease, transform 80ms ease;
+  }
+
+  .arcade-btn-sm:hover {
+    filter: brightness(1.12);
+  }
+
+  .arcade-btn-sm:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #121a3a;
+  }
+
+  .garage-card {
+    width: 156px;
+    background: rgba(14, 20, 56, 0.88);
+    border: 4px solid #3a4580;
+    padding: 10px;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 9px;
+    text-align: center;
+    transition: border-color 120ms ease, box-shadow 120ms ease;
+  }
+
+  .garage-card:hover {
+    border-color: #7986cb;
+  }
+
+  .garage-card.active {
+    border-color: #ffd23a;
+    box-shadow: 0 0 0 3px #1a1030, 0 0 18px rgba(255, 210, 58, 0.6);
+  }
+
+  .hud-pill-btn {
+    background: rgba(28, 32, 48, 0.85);
+    color: var(--fg);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font: 600 13px system-ui, sans-serif;
+    cursor: pointer;
+  }
+
+  .hud-pill-btn:hover {
+    border-color: var(--ac);
+    color: var(--ac);
+  }
+}
